@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "used_marker": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [ "minecraft:echo_shard" ],
+          "components": {
+            "minecraft:custom_data": "{ancient_borders:{tool:1b}}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ancient_borders:internal/on_marker_use"
+  }
+}
